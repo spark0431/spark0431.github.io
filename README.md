@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cyber Frontier — SR</title>
+  <title>Cyber Frontier — KUMAR TIWARI</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -36,7 +36,7 @@
 </head>
 <body>
   <header>
-    <h1>Cyber Frontier — SR</h1>
+    <h1>Cyber Frontier —  KUMAR HARSHIT</h1>
     <nav>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
@@ -78,13 +78,13 @@
     <h2>Contact</h2>
     <div class="card">
       <p>Email: your.email@example.com</p>
-      <p>GitHub: <a href="https://github.com/yourusername">github.com/yourusername</a></p>
+      <p>GitHub: <a href="https://github.com/kumarharshit>github.com/spark0431</a></p>
       <p>YouTube: <a href="https://youtube.com/@CyberFrontier">Cyber Frontier Channel</a></p>
     </div>
   </section>
 
   <footer>
-    © <span id="year"></span> Cyber Frontier — SR | Hosted on GitHub Pages
+    © <span id="year"></span> Cyber Frontier — KUMAR TIWARI | Hosted on GitHub Pages
   </footer>
 
   <script>
